@@ -1,0 +1,28 @@
+
+# Environnement
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données
+data/raw/*
+data/processed/*
+
+# Modèles
+models/*.keras
+models/*.h5
+models/*.joblib
+
+# Résultats temporaires
+*.log
+.DS_Store
+
+# Configuration locale
+.env
+
+# Cache
+.streamlit/secrets.toml
