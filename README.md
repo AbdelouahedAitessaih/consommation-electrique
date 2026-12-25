@@ -56,7 +56,7 @@ streamlit run app/streamlit_app.py
 
 ## Auteurs
 
-BOUSSOUIFA Ikram
+BOUSSOUIFA Ikram  
 AIT-ESSAIH Abdelouahed
 
 ## Encadrement
